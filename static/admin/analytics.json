@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-01T13:42:58.101676Z",
+  "generated": "2026-12-04T08:50:37.107160Z",
   "period": {
-    "start": "2025-12-01",
-    "end": "2026-12-01"
+    "start": "2025-12-04",
+    "end": "2026-12-04"
   },
-  "total": 165,
+  "total": 168,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -290,16 +290,24 @@
     {
       "date": "2026-11-27",
       "count": 1
+    },
+    {
+      "date": "2026-12-02",
+      "count": 2
+    },
+    {
+      "date": "2026-12-03",
+      "count": 1
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 127
+      "count": 129
     },
     {
       "path": "/en",
-      "count": 21
+      "count": 22
     },
     {
       "path": "/credits",
@@ -323,10 +331,10 @@
     }
   ],
   "by_lang": {
-    "en": 21
+    "en": 22
   },
   "by_section": {
-    "": 148,
+    "": 151,
     "credits": 8,
     "glossari": 5,
     "legal": 4
@@ -396,7 +404,9 @@
       "2026-11-22": 1,
       "2026-11-23": 1,
       "2026-11-24": 3,
-      "2026-11-27": 1
+      "2026-11-27": 1,
+      "2026-12-02": 1,
+      "2026-12-03": 1
     },
     "/en": {
       "2026-07-23": 1,
@@ -413,7 +423,8 @@
       "2026-10-17": 1,
       "2026-10-18": 1,
       "2026-11-18": 1,
-      "2026-11-20": 1
+      "2026-11-20": 1,
+      "2026-12-02": 1
     },
     "/credits": {
       "2026-07-22": 2,
@@ -511,7 +522,9 @@
       "2026-11-22": 1,
       "2026-11-23": 1,
       "2026-11-24": 3,
-      "2026-11-27": 1
+      "2026-11-27": 1,
+      "2026-12-02": 2,
+      "2026-12-03": 1
     },
     "credits": {
       "2026-07-22": 2,
@@ -538,7 +551,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 97
+      "count": 100
     },
     {
       "name": "Safari",
@@ -560,7 +573,7 @@
     {
       "name": "Android",
       "id": "Android",
-      "count": 41
+      "count": 43
     },
     {
       "name": "macOS",
@@ -570,7 +583,7 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 32
+      "count": 33
     },
     {
       "name": "Linux",
@@ -587,12 +600,12 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 91
+      "count": 93
     },
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 42
+      "count": 43
     },
     {
       "name": "tablet",
@@ -609,7 +622,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 109
+      "count": 111
     },
     {
       "name": "United States",
@@ -667,6 +680,11 @@
       "count": 1
     },
     {
+      "name": "Japan",
+      "id": "JP",
+      "count": 1
+    },
+    {
       "name": "South Korea",
       "id": "KR",
       "count": 1
@@ -675,23 +693,18 @@
       "name": "Sweden",
       "id": "SE",
       "count": 1
-    },
-    {
-      "name": "Vietnam",
-      "id": "VN",
-      "count": 1
     }
   ],
   "refs": [
     {
       "name": "?",
       "id": "?",
-      "count": 76
+      "count": 77
     },
     {
       "name": "Google",
       "id": "Google",
-      "count": 56
+      "count": 58
     },
     {
       "name": "chatgpt.com",
