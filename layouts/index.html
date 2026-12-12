@@ -17,6 +17,7 @@
   <div class="section-inner" style="max-width: 720px; text-align: center;">
     <blockquote style="font-size: 1.1rem; line-height: 1.6; font-style: italic; color: var(--text-dim); margin: 0; border: none; padding: 0;">
       <p>{{ i18n "hero_cita" }}</p>
+      <footer class="quote-source">— <cite>{{ i18n "hero_cita_autor" | safeHTML }}</cite></footer>
     </blockquote>
   </div>
 </section>
@@ -31,8 +32,11 @@
         <div class="profile-photo">
           <img src="/img/curriculum/JoanMartinezPeidro.png" alt="Joan Martínez Peidro" loading="lazy" style="width:100%;max-width:400px;display:block;border-radius:8px;">
         </div>
-        <h3 class="profile-name">Joan Martínez Peidro</h3>
-        <p class="profile-role">{{ i18n "profile_role" | default "Ceramista · Fundador" }}</p>
+        <div class="profile-meta">
+          <h3 class="profile-name">Joan Martínez Peidro</h3>
+          <p class="profile-years">{{ i18n "profile_years" }}</p>
+          <p class="profile-role">{{ i18n "profile_role" | default "Ceramista · Fundador" }}</p>
+        </div>
       </div>
       <div>
         <div class="content-text">{{ i18n "joan_intro" | markdownify }}</div>

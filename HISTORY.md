@@ -4,6 +4,16 @@ Registre cronològic de canvis, decisions i tasques realitzades.
 
 ---
 
+## 2026-12-12
+
+### Mort del fundador i autoria de la cita
+- **Arxius:** `i18n/ca.yaml`, `i18n/en.yaml`, `layouts/index.html`, `assets/css/main.css`
+- Joan Martínez Peidro (02/09/1945 – 11/11/2026): any de naixement completat a la intro i al currículum, línia final "Mor, als 81 anys" i anys al perfil (`.profile-years`, dins d'un nou `.profile-meta`).
+- Cita d'obertura signada: Viquipèdia, article «Artesania» (CC BY-SA), dins `<footer class="quote-source">`.
+- Nova clau i18n `hero_cita_autor` (CA+EN) i estils `.quote-source`.
+
+---
+
 ## 2026-07-22
 
 ### Navegació mòbil amb icones de línia
