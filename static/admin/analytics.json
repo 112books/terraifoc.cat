@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-15T12:23:59.463639Z",
+  "generated": "2026-12-16T17:44:09.837007Z",
   "period": {
-    "start": "2025-12-15",
-    "end": "2026-12-15"
+    "start": "2025-12-16",
+    "end": "2026-12-16"
   },
-  "total": 182,
+  "total": 183,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -330,6 +330,10 @@
     {
       "date": "2026-12-14",
       "count": 1
+    },
+    {
+      "date": "2026-12-15",
+      "count": 1
     }
   ],
   "hits": [
@@ -339,7 +343,7 @@
     },
     {
       "path": "/en",
-      "count": 25
+      "count": 26
     },
     {
       "path": "/credits",
@@ -363,10 +367,10 @@
     }
   ],
   "by_lang": {
-    "en": 25
+    "en": 26
   },
   "by_section": {
-    "": 165,
+    "": 166,
     "credits": 8,
     "glossari": 5,
     "legal": 4
@@ -466,7 +470,8 @@
       "2026-12-02": 1,
       "2026-12-04": 1,
       "2026-12-06": 1,
-      "2026-12-13": 1
+      "2026-12-13": 1,
+      "2026-12-15": 1
     },
     "/credits": {
       "2026-07-22": 2,
@@ -574,7 +579,8 @@
       "2026-12-11": 1,
       "2026-12-12": 3,
       "2026-12-13": 3,
-      "2026-12-14": 1
+      "2026-12-14": 1,
+      "2026-12-15": 1
     },
     "credits": {
       "2026-07-22": 2,
@@ -601,7 +607,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 108
+      "count": 109
     },
     {
       "name": "Safari",
@@ -626,14 +632,14 @@
       "count": 49
     },
     {
-      "name": "Windows",
-      "id": "Windows",
+      "name": "macOS",
+      "id": "macOS",
       "count": 34
     },
     {
-      "name": "macOS",
-      "id": "macOS",
-      "count": 33
+      "name": "Windows",
+      "id": "Windows",
+      "count": 34
     },
     {
       "name": "Linux",
@@ -660,7 +666,7 @@
     {
       "name": "tablet",
       "id": "tablet",
-      "count": 24
+      "count": 25
     },
     {
       "name": "desktophd",
@@ -677,7 +683,7 @@
     {
       "name": "United States",
       "id": "US",
-      "count": 40
+      "count": 41
     },
     {
       "name": "Brazil",
@@ -749,7 +755,7 @@
     {
       "name": "?",
       "id": "?",
-      "count": 82
+      "count": 83
     },
     {
       "name": "Google",
