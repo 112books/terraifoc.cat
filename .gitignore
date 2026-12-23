@@ -5,3 +5,4 @@ public/
 *.swo
 *~
 -originals/
+__pycache__/

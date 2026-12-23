@@ -66,11 +66,11 @@ enableRobotsTXT = true
 
 [languages]
   [languages.ca]
-    languageName = "Català"
+    label = "Català"
     contentDir = "content"
     weight = 1
   [languages.en]
-    languageName = "English"
+    label = "English"
     contentDir = "content/en"
     weight = 2
 
