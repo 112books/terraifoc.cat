@@ -180,6 +180,18 @@ GitHub Actions workflow in `.github/workflows/deploy.yml`:
 
 Output is deployed to GitHub Pages at `https://terraifoc.cat/` via the CNAME record.
 
+### Bumping Hugo
+
+The Hugo version is pinned in `HUGO_VERSION` (deploy.yml), not `latest` — an unpinned
+Hugo release silently broke the deploy once (removed `languageName` key, Dec 2026).
+Local and CI must match, otherwise local only warns while CI fails.
+
+1. Change `HUGO_VERSION` in `.github/workflows/deploy.yml`
+2. Install the same version locally: the macOS release is only a `.pkg`; verify the
+   SHA256 against `hugo_<ver>_checksums.txt`, extract with `pkgutil --expand-full`
+   (no sudo), then copy the binary to `~/bin/hugo-<ver>` and repoint `~/bin/hugo`
+3. `hugo --minify` locally, then push and check the run
+
 ## Naming Conventions
 
 - **Files:** kebab-case (e.g., `sync-terraifoc.sh`, `baseof.html`, `main.css`)
