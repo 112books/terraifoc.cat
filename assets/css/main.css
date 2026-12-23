@@ -1138,3 +1138,171 @@ main[tabindex="-1"]:focus { outline: none; }
 }
 
 .quote-source a:hover { color: var(--foc); }
+
+/* ── 404 ─────────────────────────────────────────────────────────── */
+.error-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+}
+
+.error-wrap {
+  width: 100%;
+  max-width: var(--content-narrow);
+  text-align: center;
+}
+
+.error-brand { display: inline-block; margin-bottom: 22px; }
+.error-brand img { width: 96px; height: auto; }
+
+.error-code {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.4em;
+  text-indent: 0.4em;
+  color: var(--cendra);
+  margin-bottom: 6px;
+}
+
+.error-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 4.6vw, 2rem);
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  margin-bottom: 14px;
+}
+
+.error-text {
+  max-width: 44ch;
+  margin: 0 auto 30px;
+  font-size: 0.95rem;
+  color: var(--text-dim);
+}
+
+.error-btn {
+  display: inline-block;
+  padding: 13px 38px;
+  border: 1px solid var(--terra);
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--terra);
+  transition: background 0.3s, color 0.3s;
+}
+
+.error-btn:hover { background: var(--terra); color: #fff; opacity: 1; }
+
+.error-alt {
+  margin-top: 20px;
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+}
+
+.error-alt a,
+.error-help a {
+  color: var(--cendra);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.error-alt a:hover,
+.error-help a:hover { color: var(--foc); opacity: 1; }
+
+.error-help {
+  margin-top: 26px;
+  font-size: 0.78rem;
+  color: var(--text-dim);
+}
+
+/* Gerro trencat */
+.error-vase {
+  display: block;
+  width: min(220px, 58vw);
+  height: auto;
+  margin: 0 auto 4px;
+  overflow: visible;
+}
+
+.vase-shadow { fill: var(--terra); opacity: 0.07; }
+
+.vase-body {
+  transform: rotate(-5deg);
+  transform-box: view-box;
+  transform-origin: 120px 196px;
+  animation: vase-tilt 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes vase-tilt {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(-5deg); }
+}
+
+.vase-shape { fill: var(--terra); }
+
+.vase-handle {
+  fill: none;
+  stroke: var(--terra);
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+
+.vase-crack {
+  fill: none;
+  stroke: var(--bg);
+  stroke-width: 4.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 300;
+  animation: vase-crack 0.9s ease-out 0.18s both;
+}
+
+.vase-crack--branch { stroke-width: 3; animation-delay: 0.6s; }
+
+@keyframes vase-crack {
+  from { stroke-dashoffset: 300; }
+  to   { stroke-dashoffset: 0; }
+}
+
+.vase-chip { fill: var(--bg); }
+
+.vase-shard {
+  fill: var(--terra);
+  opacity: 0.9;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: vase-shard 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.vase-shard--cendra { fill: var(--cendra); }
+.vase-shard--foc { fill: var(--foc); opacity: 0.85; }
+.vase-shard--1 { animation-delay: 0.55s; }
+.vase-shard--2 { animation-delay: 0.63s; }
+.vase-shard--3 { animation-delay: 0.71s; }
+.vase-shard--4 { animation-delay: 0.79s; }
+
+@keyframes vase-shard {
+  from { opacity: 0; transform: translateY(-10px) scale(0.85); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (max-width: 480px) {
+  .error-page { padding: 26px 20px; }
+  .error-brand { margin-bottom: 16px; }
+  .error-brand img { width: 78px; }
+  .error-vase { width: min(172px, 46vw); }
+  .error-text { margin-bottom: 22px; font-size: 0.9rem; }
+  .error-help { margin-top: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vase-body,
+  .vase-crack,
+  .vase-shard { animation: none; opacity: 1; stroke-dashoffset: 0; }
+  .vase-shard { transform: none; }
+}
+

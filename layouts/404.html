@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Lang }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' fonts.googleapis.com 'unsafe-inline'; font-src fonts.gstatic.com; script-src 'self' 'unsafe-inline' gc.zgo.at; img-src 'self' data:; connect-src 'self' https://formspree.io https://terraifoc-cat.goatcounter.com; frame-src https://www.youtube.com; base-uri 'self'">
+  <title>404 · {{ i18n "hero_brand" }}</title>
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#361712">
+  <link rel="icon" href="/img/terraifoc-mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/terraifoc-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Jost:wght@300;350;400;500;600&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;350;400;500;600&display=swap">
+  </noscript>
+  {{ $css := resources.Get "css/main.css" | resources.Minify }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+  <script data-goatcounter="https://terraifoc-cat.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</head>
+<body class="error-page">
+  <main class="error-wrap">
+    <a class="error-brand" href="/{{ if eq .Site.Language.Lang "en" }}en/{{ end }}">
+      <img src="/img/terraifoc-logo.svg" alt="{{ i18n "hero_brand" }}">
+    </a>
+
+    <p class="error-code">404</p>
+
+    <svg class="error-vase" viewBox="0 0 240 240" role="img" aria-label="{{ i18n "notfound_vase_alt" }}">
+      <ellipse class="vase-shadow" cx="120" cy="222" rx="78" ry="6"/>
+      <g class="vase-body">
+        <ellipse class="vase-shape" cx="120" cy="31" rx="17" ry="5"/>
+        <path class="vase-shape" d="M106 30 L106 62 C96 66 76 84 76 120 C76 156 90 180 96 196 L144 196 C150 180 164 156 164 120 C164 84 144 66 134 62 L134 30 Z"/>
+        <path class="vase-handle" d="M134 52 C156 52 164 74 163 106"/>
+        <polygon class="vase-chip" points="126,25 148,29 131,42"/>
+        <path class="vase-crack" d="M132 44 L118 68 L130 94 L114 120 L130 146 L118 172 L120 196"/>
+        <path class="vase-crack vase-crack--branch" d="M130 94 L146 108"/>
+      </g>
+      <polygon class="vase-shard vase-shard--1" points="52,208 76,197 70,219"/>
+      <polygon class="vase-shard vase-shard--cendra vase-shard--2" points="170,210 194,199 189,221"/>
+      <polygon class="vase-shard vase-shard--foc vase-shard--3" points="92,213 112,206 107,228"/>
+      <polygon class="vase-shard vase-shard--cendra vase-shard--4" points="126,211 148,203 143,225"/>
+    </svg>
+
+    <h1 class="error-title">{{ i18n "notfound_title" }}</h1>
+    <p class="error-text">{{ i18n "notfound_text" }}</p>
+
+    <a class="error-btn" href="/{{ if eq .Site.Language.Lang "en" }}en/{{ end }}">{{ i18n "notfound_home" }}</a>
+
+    <p class="error-alt">
+      <a href="/{{ if eq .Site.Language.Lang "en" }}{{ else }}en/{{ end }}">{{ i18n "notfound_other" }}</a>
+    </p>
+
+    <p class="error-help">{{ i18n "notfound_help" }} <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p>
+  </main>
+</body>
+</html>

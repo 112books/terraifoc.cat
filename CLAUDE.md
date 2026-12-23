@@ -33,6 +33,7 @@ Hugo static site for **Terra i Foc**, an artisan ceramics workshop in El Pago (S
 │   └── en.yaml                    # English translations
 ├── layouts/
 │   ├── _default/baseof.html       # Base template (CSP, SEO meta, lightbox, JS)
+│   ├── 404.html                   # 404 page — standalone (no header/footer): cracked vase SVG + link home
 │   ├── index.html                 # Homepage layout (all sections: hero, joan, familia, taller, collab, glossari, galeria, contacte)
 │   └── partials/
 │       ├── header.html            # Fixed header with nav + language switcher
@@ -133,6 +134,15 @@ base-uri 'self'
 - Hover zoom effect (scale 1.04)
 - Lightbox: click image → fullscreen overlay, close via button/click-outside/Escape
 - Image aspect-ratio: 1 (square) with object-fit: cover
+
+### 404 Page
+- `layouts/404.html` — **standalone** (does not extend `baseof.html`, so no password gate, header, footer or lightbox)
+- Inline SVG of a cracked, slightly tilted ceramic vase + shards on the ground; CSS animation draws the
+  crack and settles the shards, disabled under `prefers-reduced-motion`
+- Styles live in `assets/css/main.css` under `/* ── 404 ── */` (classes `.error-*`, `.vase-*`)
+- `noindex, follow` meta; buttons point to `/` (ca) or `/en/` (en), with a cross-language link
+- i18n keys: `notfound_title`, `notfound_text`, `notfound_home`, `notfound_other`, `notfound_help`, `notfound_vase_alt`
+- Hugo generates `public/404.html` and `public/en/404.html`; GitHub Pages serves the root one for any unknown path
 
 ### Reading Progress
 - Top bar (2px, --foc color) that fills as user scrolls
