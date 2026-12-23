@@ -175,8 +175,8 @@ hugo --minify --buildDrafts
 GitHub Actions workflow in `.github/workflows/deploy.yml`:
 1. Trigger: push to `main` or manual dispatch
 2. Build: `peaceiris/actions-hugo@v3` (pinned `HUGO_VERSION`) with `hugo --minify`
-3. Upload: `actions/upload-pages-artifact@v3` (path: `./public`)
-4. Deploy: `actions/deploy-pages@v4`
+3. Upload: `actions/upload-pages-artifact@v5` (path: `./public`)
+4. Deploy: `actions/deploy-pages@v5`
 
 Output is deployed to GitHub Pages at `https://terraifoc.cat/` via the CNAME record.
 
