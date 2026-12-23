@@ -11,11 +11,11 @@ Hugo static site for **Terra i Foc**, an artisan ceramics workshop in El Pago (S
 
 ## Tech Stack
 
-- **Framework:** Hugo (extended, latest version)
+- **Framework:** Hugo extended, **version pinned** (`HUGO_VERSION` in `.github/workflows/deploy.yml`, currently 0.173.0) — keep the local `hugo version` in sync
 - **Language:** Go-based templating with i18n
 - **CSS:** Custom, single file, no framework
 - **Font:** Jost (Google Fonts, preconnected + preloaded)
-- **CI/CD:** GitHub Actions (peaceiris/actions-hugo v3 + actions/configure-pages v5)
+- **CI/CD:** GitHub Actions (peaceiris/actions-hugo v3 + actions/configure-pages v6)
 
 ## Project Structure
 
@@ -53,7 +53,7 @@ Hugo static site for **Terra i Foc**, an artisan ceramics workshop in El Pago (S
 baseURL = "https://terraifoc.cat/"
 title = "Terra i Foc"
 defaultContentLanguage = "ca"
-disableKinds = ["taxonomy", "term", "RSS"]
+disableKinds = ["taxonomy", "term", "RSS", "section"]
 enableRobotsTXT = true
 
 [params]
@@ -174,7 +174,7 @@ hugo --minify --buildDrafts
 
 GitHub Actions workflow in `.github/workflows/deploy.yml`:
 1. Trigger: push to `main` or manual dispatch
-2. Build: `peaceiris/actions-hugo@v3` with `hugo --minify`
+2. Build: `peaceiris/actions-hugo@v3` (pinned `HUGO_VERSION`) with `hugo --minify`
 3. Upload: `actions/upload-pages-artifact@v3` (path: `./public`)
 4. Deploy: `actions/deploy-pages@v4`
 

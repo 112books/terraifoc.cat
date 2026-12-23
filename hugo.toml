@@ -1,7 +1,7 @@
 baseURL = "https://terraifoc.cat/"
 title = "Terra i Foc"
 defaultContentLanguage = "ca"
-disableKinds = ["taxonomy", "term", "RSS"]
+disableKinds = ["taxonomy", "term", "RSS", "section"]
 enableRobotsTXT = true
 
 [params]
